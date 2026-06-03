@@ -1,0 +1,6 @@
+{
+  "name": "بث مباشر وترددات القنوات",
+  "description": "تطبيق متكامل لمشاهدة البث المباشر للقنوات الفضائية ومعرفة ترددات نايل سات والقنوات الأوروبية (هوت بيرد) حسب الدول والتصنيفات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
